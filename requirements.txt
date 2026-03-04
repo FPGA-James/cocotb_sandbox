@@ -1,0 +1,11 @@
+cocotb==2.0.1
+cocotb-bus==0.3.0
+cocotbext-axi==0.1.26
+find_libpython==0.5.1
+iniconfig==2.3.0
+packaging==26.0
+pluggy==1.6.0
+Pygments==2.19.2
+pytest==9.0.2
+pyuvm==4.0.1
+scapy==2.7.0

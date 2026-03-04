@@ -1,0 +1,7 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1772654546" />
+    <testcase name="adder_basic_test" classname="test_axi_fifo" file="/Users/james/Workspace/coco_test/cocotb/test_axi_fifo.py" lineno="23" time="5.1975250244140625e-05" sim_time_ns="20.0" ratio_time="384798.53211009176" />
+    <testcase name="fifo_wr_randomised_test" classname="test_axi_fifo" file="/Users/james/Workspace/coco_test/cocotb/test_axi_fifo.py" lineno="29" time="1.2874603271484375e-05" sim_time_ns="2.0" ratio_time="155344.59259259258" />
+  </testsuite>
+</testsuites>
